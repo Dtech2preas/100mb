@@ -5,3 +5,5 @@ app/build/
 build/
 __pycache__/
 node_modules/
+www/
+android/
