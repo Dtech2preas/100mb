@@ -278,9 +278,9 @@
 
   <div class="hero">
     <h1>Past Papers Archive</h1>
-    <p class="subtitle">Access examination papers from 2009 to 2026</p>
+    <p class="subtitle">Browse Department of Basic Education exam papers</p>
     <div class="info-box">
-      Includes 2026–2009 June & Nov exams and memos. Filter by subject, year, or exam date.
+      Find question papers, memos, and answer books by subject, year, or exam date.
     </div>
   </div>
 
@@ -303,18 +303,6 @@
 
         <select id="year-filter" title="Filter by Year">
           <option value="">All Years</option>
-          <option value="2026">2026</option>
-          <option value="2025">2025</option>
-          <option value="2024">2024</option>
-          <option value="2023">2023</option>
-          <option value="2022">2022</option>
-          <option value="2021">2021</option>
-          <option value="2020">2020</option>
-          <option value="2019">2019</option>
-          <option value="2018">2018</option>
-          <option value="2017">2017</option>
-          <option value="2016">2016</option>
-          <option value="2015">2015</option>
         </select>
       </div>
     </div>
@@ -330,6 +318,7 @@
     </div>
   </div>
 
+  <script src="paper-years.js"></script>
   <script>
     let papers = [];
 
@@ -338,6 +327,7 @@
         const response = await fetch('papers.json');
         papers = await response.json();
         populateSubjects();
+        populatePaperYears(papers);
         filterPapers();
       } catch (error) {
         console.error('Error loading papers:', error);
@@ -377,7 +367,7 @@
       }
 
       if (year) {
-        filtered = filtered.filter(p => p.name.includes(year));
+        filtered = filtered.filter(p => getPaperYear(p) === year);
       }
 
       // Update results count

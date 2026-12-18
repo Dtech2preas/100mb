@@ -65,7 +65,6 @@ header h1 {
   font-size: 1.2rem;
 }
 .card-body {
-  display: none;
   padding: 1rem;
   background: #1a1a1a;
 }
@@ -89,37 +88,64 @@ header h1 {
     function openInBrowser(url) {
       window.open(url, '_blank', 'noopener,noreferrer');
     }
+
+    const applicationDate = new Intl.DateTimeFormat('en-ZA', {
+      day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
+    });
+
+    function formatApplicationDate(date) {
+      return applicationDate.format(new Date(`${date}T00:00:00Z`));
+    }
   </script>
 </head>
 <body>
   <header>
     <img src="logo.png" alt="D-TECH Logo">
-    <h1>Empowering the Youth Through Digital Innovation</h1>
+    <h1>South African university applications</h1>
   </header>
   <div class="container" id="university-list">
-    <!-- Dynamic content here -->
+    <h2>2027 undergraduate intake</h2>
+    <p>For South African school leavers applying for a first degree, diploma or certificate. The fees below are for standard online applications by South African citizens, in rand. Tuition, registration and residence fees are separate.</p>
+    <p>Most regular 2027 deadlines have passed. Check the university's official page for selected late openings, course-specific deadlines, and confirmed 2028 dates. If you're in matric, check which Grade 11 or Grade 12 results your chosen course requires.</p>
+    <p><small>Application information checked 18 December 2026.</small></p>
   </div>
   <script>
     fetch('data.json')
-      .then(res => res.json())
+      .then(res => {
+        if (!res.ok) throw new Error('Could not load the university directory');
+        return res.json();
+      })
       .then(data => {
         const container = document.getElementById('university-list');data.forEach(u => {
-      const card = document.createElement('div');
+      const card = document.createElement('details');
       card.className = 'card';
 
-      const header = document.createElement('div');
+      const header = document.createElement('summary');
       header.className = 'card-header';
       header.innerHTML = `<h2>${u.name}</h2><p>${u.province}, ${u.city} - ${u.type}</p>`;
 
       const body = document.createElement('div');
       body.className = 'card-body';
+      const application = u.application;
+      const fee = application.southAfricanFee === 0 ? 'Free' : `R${application.southAfricanFee}`;
+      const dates = [
+        application.open && `Opened ${formatApplicationDate(application.open)}`,
+        application.close && `General closing date: ${formatApplicationDate(application.close)}`
+      ].filter(Boolean).join(' · ');
       body.innerHTML = `
+        <p><strong>Online application fee (South African citizens):</strong> ${fee}</p>
+        ${application.feeNote ? `<p>${application.feeNote}</p>` : ''}
+        ${dates ? `<p>${dates}</p>` : ''}
+        ${application.datesNote ? `<p>${application.datesNote}</p>` : ''}
+        <p><a href="${application.link}" target="_blank" rel="noopener noreferrer">Official application page</a> ·
+          <a href="${application.source}" target="_blank" rel="noopener noreferrer">Admissions source</a>
+          ${application.feeSource ? ` · <a href="${application.feeSource}" target="_blank" rel="noopener noreferrer">Fee source</a>` : ''}
+          ${application.datesSource ? ` · <a href="${application.datesSource}" target="_blank" rel="noopener noreferrer">Next intake source</a>` : ''}</p>
         <p><strong>Motto:</strong> ${u.motto || 'N/A'}</p>
         <p><strong>Website:</strong> <a href="#" onclick="openInBrowser('${u.website}')">${u.website}</a></p>
-        <p><strong>Application:</strong> Opens ${u.application.open}, Closes ${u.application.close}, Fee: R${u.application.fee}, Late Allowed: ${u.application.lateAllowed ? 'Yes' : 'No'} | <a href="#" onclick="openInBrowser('${u.application.link}')">Apply Here</a></p>
         <p><strong>Faculties:</strong> ${u.faculties.join(', ')}</p>
         <p><strong>Language of Instruction:</strong> ${u.language}</p>
-        <p><strong>NSFAS:</strong> ${u.nsfas ? 'Accepted' : 'Not Accepted'}</p>
+        <p><strong>NSFAS:</strong> <a href="nsfas.html">Check student and qualification eligibility</a></p>
         <p><strong>Bursary Info:</strong> <a href="#" onclick="openInBrowser('${u.bursaryLink}')">Click Here</a></p>
         <p><strong>Residence Available:</strong> ${u.residence.available ? 'Yes' : 'No'}</p>
         <p><strong>Campuses:</strong> ${u.campuses.join(', ')}</p>
@@ -137,14 +163,14 @@ header h1 {
         <p><strong>Notes:</strong> ${u.notes || 'None'}</p>
       `;
 
-      header.addEventListener('click', () => {
-        body.style.display = body.style.display === 'none' ? 'block' : 'none';
-      });
-
       card.appendChild(header);
       card.appendChild(body);
       container.appendChild(card);
     });
+  }).catch(() => {
+    const message = document.createElement('p');
+    message.textContent = 'The university directory could not load. Please refresh and try again.';
+    document.getElementById('university-list').appendChild(message);
   });
 
   </script>

@@ -10,15 +10,19 @@
     "website": "https://uct.ac.za",
     "application": {
       "link": "https://applyonline.uct.ac.za",
-      "open": "2025-04-01",
-      "close": "2025-07-31",
-      "fee": 100,
-      "lateAllowed": false
+      "open": "2026-04-01",
+      "close": "2026-07-31",
+      "southAfricanFee": 100,
+      "source": "https://uct.ac.za/students/applications-apply-undergraduate-qualifications/application-procedure",
+      "feeNote": "The R300 rate is for undergraduate applicants from outside SADC.",
+      "datesNote": "No late applications for 2027. UCT's faculties of Commerce and Humanities say 2028 applications will open in April 2027.",
+      "datesSource": "https://commerce.uct.ac.za/applying-commerce/undergraduate-studies"
     },
     "faculties": [
       "Science",
       "Commerce",
-      "Engineering",
+      "Engineering and the Built Environment",
+      "Humanities",
       "Law",
       "Health Sciences"
     ],
@@ -58,11 +62,12 @@
   "motto": "The University of Limpopo for human and environmental wellness in a rural context; finding solutions for Africa!",
   "website": "https://www.ul.ac.za",
   "application": {
-    "link": "https://www.ul.ac.za/admissions/undergraduate-studies/",
-    "open": "2025-04-01",
-    "close": "2025-10-31",
-    "fee": 200,
-    "lateAllowed": false
+    "link": "https://ul.ac.za/admissions/undergraduate-studies/",
+    "open": "2026-04-01",
+    "close": "2026-09-30",
+    "southAfricanFee": 200,
+    "source": "https://ul.ac.za/study-with-us-university-of-limpopo-2027-application-now-open",
+    "datesNote": "Medicine (MBChB) closed earlier, on 30 July 2026."
   },
   "faculties": [
     "Humanities",
@@ -106,11 +111,14 @@
   "motto": "Creating Futures",
   "website": "https://www.cput.ac.za",
   "application": {
-    "link": "https://www.cput.ac.za/study/apply",
-    "open": "2025-05-13",
-    "close": "2025-09-30",
-    "fee": 0,
-    "lateAllowed": false
+    "link": "https://cput.ac.za/study-at-cput/undergraduate/apply/step-3",
+    "open": "2026-05-11",
+    "close": "2026-09-30",
+    "southAfricanFee": 0,
+    "source": "https://cput.ac.za/study-at-cput/undergraduate/apply",
+    "feeNote": "CPUT lists R100 for manual applications only.",
+    "feeSource": "https://cput.ac.za/study/apply/step-5-pay-the-application-fee",
+    "datesNote": "Some qualifications closed earlier. CPUT says no late undergraduate applications for 2027."
   },
   "faculties": [
     "Applied Sciences",
@@ -150,7 +158,7 @@
     "instagram": "https://www.instagram.com/CPUT",
     "twitter": "https://twitter.com/CPUT"
   },
-  "notes": "Application fee is non-refundable. Meeting the minimum APS does not guarantee admission; specific programs may have higher requirements."
+  "notes": "Meeting the minimum APS does not guarantee admission; specific programmes may have higher requirements."
 },
 {
   "name": "Durban University of Technology",
@@ -162,11 +170,13 @@
   "motto": "Creative. Distinctive. Impactful.",
   "website": "https://www.dut.ac.za",
   "application": {
-    "link": "https://www.cao.ac.za",
-    "open": "2024-03-01",
-    "close": "2024-09-30",
-    "fee": 250,
-    "lateAllowed": false
+    "link": "https://www.cao.ac.za/",
+    "close": "2026-09-30",
+    "southAfricanFee": 250,
+    "source": "https://www.dut.ac.za/student_services/student_registration/",
+    "feeNote": "Central Applications Office (CAO) on-time rate. R300 is the international rate. The late fee does not extend a programme deadline.",
+    "feeSource": "https://cao.ac.za/2027%20Entry%20FAQs.html",
+    "datesNote": "Some programmes closed earlier. Before paying for a late application, check whether your programme is accepting one."
   },
   "faculties": [
     "Accounting and Informatics",
@@ -220,11 +230,12 @@
   "motto": "Pro Gentibus Sapientia",
   "website": "https://www.unisa.ac.za",
   "application": {
-    "link": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission",
-    "open": "2025-09-01",
-    "close": "2026-01-01",
-    "fee": 135,
-    "lateAllowed": false
+    "link": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications",
+    "southAfricanFee": 160,
+    "source": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications",
+    "feeNote": "The fee is once-off. If you have already paid a Unisa application fee, you do not pay it again.",
+    "feeSource": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/FAQs",
+    "datesNote": "The regular intake is closed. Applications for limited undergraduate qualifications open on 4 January 2027. Check Unisa's site for the available qualifications and deadlines."
   },
   "faculties": [
     "Accounting Sciences",
@@ -286,11 +297,13 @@
   "motto": "Inspiring Greatness",
   "website": "https://www.ukzn.ac.za",
   "application": {
-    "link": "https://ww1.applications.ukzn.ac.za/",
-    "open": "2025-04-01",
-    "close": "2025-09-30",
-    "fee": 420,
-    "lateAllowed": true
+    "link": "https://www.cao.ac.za/",
+    "close": "2026-09-30",
+    "southAfricanFee": 250,
+    "source": "https://applications.ukzn.ac.za/uncategorized/2026-applications/",
+    "feeNote": "First-time undergraduate applicants apply through CAO. The fee for direct or returning UKZN applicants is separate.",
+    "feeSource": "https://cao.ac.za/2027%20Entry%20FAQs.html",
+    "datesNote": "Medicine closed on 30 June 2026. Other programmes closed on 30 September 2026."
   },
   "faculties": [
     "College of Agriculture, Engineering & Science",
@@ -346,11 +359,13 @@
   "motto": "Inspiring Greatness",
   "website": "https://www.nwu.ac.za",
   "application": {
-    "link": "https://studies.nwu.ac.za/undergraduate-studies/application",
-    "open": "2025-04-01",
-    "close": "2025-08-31",
-    "fee": 600,
-    "lateAllowed": false
+    "link": "https://studies.nwu.ac.za/studies/apply",
+    "close": "2026-08-31",
+    "southAfricanFee": 150,
+    "source": "https://studies.nwu.ac.za/studies/apply",
+    "feeNote": "The R600 fee is for international applicants.",
+    "feeSource": "https://studies.nwu.ac.za/studies/frequently-asked-questions-faqs",
+    "datesNote": "Selection programmes have earlier deadlines."
   },
   "faculties": [
     "Economic and Management Sciences",
@@ -403,10 +418,11 @@
   "website": "https://www.ufs.ac.za",
   "application": {
     "link": "https://apply.ufs.ac.za/",
-    "open": "2024-04-01",
-    "close": "2024-09-30",
-    "fee": 0,
-    "lateAllowed": false
+    "open": "2026-04-01",
+    "close": "2026-09-30",
+    "southAfricanFee": 0,
+    "source": "https://apply.ufs.ac.za/",
+    "datesNote": "Some selection programmes, including Medicine, closed earlier. Check the programme-specific dates."
   },
   "faculties": [
     "Economic and Management Sciences",
@@ -458,10 +474,13 @@
   "website": "https://www.up.ac.za",
   "application": {
     "link": "https://www.up.ac.za/online-application",
-    "open": "2025-04-01",
-    "close": "2025-06-30",
-    "fee": 300,
-    "lateAllowed": false
+    "open": "2026-04-01",
+    "close": "2026-06-30",
+    "southAfricanFee": 300,
+    "source": "https://up.ac.za/online-application/important-dates",
+    "feeNote": "Free if your household income is R150 000 a year or less and you upload proof of income as required by UP.",
+    "feeSource": "https://up.ac.za/online-application/article/2746913/application-fee",
+    "datesNote": "Veterinary Science closed earlier, on 31 May 2026."
   },
   "faculties": [
     "Engineering, Built Environment and Information Technology",
@@ -518,10 +537,10 @@
   "website": "https://www.ru.ac.za",
   "application": {
     "link": "https://ross.ru.ac.za/ugadmissions",
-    "open": "2024-04-01",
-    "close": "2024-09-30",
-    "fee": 1000,
-    "lateAllowed": false
+    "close": "2026-09-30",
+    "southAfricanFee": 100,
+    "source": "https://ross.ru.ac.za/forms/ug_application.pdf",
+    "feeSource": "https://ross.ru.ac.za/ugadmissions"
   },
   "faculties": [
     "Commerce",
@@ -570,15 +589,12 @@
   "motto": "Creating Opportunities",
   "website": "https://www.ump.ac.za",
   "application": {
-    "link": "https://www.ump.ac.za/Study-with-us/Application-Process/Online-Applications",
-    "open": "2025-06-01",
-    "close": "2025-11-30",
-    "fee": {
-      "SA": 200,
-      "SADC": 400,
-      "International": 550
-    },
-    "lateAllowed": false
+    "link": "https://www.ump.ac.za/Study-With-Us/Application-Process/Online-Applications",
+    "open": "2026-06-01",
+    "close": "2026-11-30",
+    "southAfricanFee": 0,
+    "source": "https://www.ump.ac.za/Study-With-Us/Application-Process/Online-Applications",
+    "feeNote": "UMP scrapped application fees from the 2027 intake onward. Older application fee amounts no longer apply."
   },
   "faculties": [
     "Agriculture and Natural Sciences",
@@ -618,57 +634,7 @@
     "instagram": "https://www.instagram.com/UniMpumalanga",
     "twitter": "https://twitter.com/UniMpumalanga"
   },
-  "notes": "Application fee is non-refundable. Meeting the minimum APS does not guarantee admission; specific programs may have higher requirements."
-},
-{
-  "name": "University of Cape Town",
-  "short": "UCT",
-  "province": "Western Cape",
-  "city": "Cape Town",
-  "type": "Public",
-  "logo": "uct.png",
-  "motto": "Spes Bona",
-  "website": "https://www.uct.ac.za",
-  "application": {
-    "link": "https://applyonline.uct.ac.za",
-    "open": "2025-04-01",
-    "close": "2025-07-31",
-    "fee": 100,
-    "lateAllowed": false
-  },
-  "faculties": [
-    "Commerce",
-    "Engineering and the Built Environment",
-    "Health Sciences",
-    "Law",
-    "Science",
-    "Humanities"
-  ],
-  "minAPS": 36,
-  "language": "English",
-  "nsfas": true,
-  "bursaryLink": "https://www.uct.ac.za/financial-aid",
-  "residence": {
-    "available": true
-  },
-  "campuses": ["Upper Campus", "Middle Campus", "Lower Campus"],
-  "highlights": [
-    "Top-ranked in Africa",
-    "World-class research facilities",
-    "Strong international reputation"
-  ],
-  "contact": {
-    "email": "info@uct.ac.za",
-    "phone": "021 650 9111",
-    "address": "Rondebosch, Cape Town, 7700"
-  },
-  "map": "https://maps.google.com/?q=University+of+Cape+Town",
-  "social": {
-    "facebook": "https://facebook.com/uct.ac.za",
-    "instagram": "https://instagram.com/uct.ac.za",
-    "twitter": "https://twitter.com/uct_news"
-  },
-  "notes": "Application fee is non-refundable. International applicants may have different deadlines."
+  "notes": "Meeting the minimum APS does not guarantee admission; specific programmes may have higher requirements."
 },
 {
   "name": "Nelson Mandela University",
@@ -680,13 +646,12 @@
   "motto": "Change the world",
   "website": "https://www.mandela.ac.za",
   "application": {
-    "link": "https://www.mandela.ac.za/Study-at-Mandela/Application/Apply-undergraduate",
-    "open": "2025-04-01",
-    "close": "2025-09-30",
-    "fee": 0,
-    "lateAllowed": true,
-    "lateOpen": "2025-10-01",
-    "lateClose": "2025-10-31"
+    "link": "https://applyonline.mandela.ac.za/",
+    "close": "2026-09-30",
+    "southAfricanFee": 0,
+    "source": "https://publications.mandela.ac.za/publications/media/Store/documents/Prospective%20students/MandelaUni-Undergraduate-Guide.pdf",
+    "feeNote": "No application fee for South African citizens. The international application fee is separate.",
+    "datesNote": "30 September was the final published date for most programmes. Medicine, Pharmacy and Radiography closed earlier. Check the portal for any reopened programmes."
   },
   "faculties": [
     "Faculty of Business and Economic Sciences",
@@ -727,7 +692,7 @@
     "instagram": "https://www.instagram.com/mandelauni",
     "twitter": "https://twitter.com/MandelaUni"
   },
-  "notes": "Application fee is non-refundable. Meeting the minimum APS does not guarantee admission; specific programs may have higher requirements."
+  "notes": "Meeting the minimum APS does not guarantee admission; specific programmes may have higher requirements."
 },
 {
   "name": "University of the Witwatersrand",
@@ -740,12 +705,10 @@
   "website": "https://www.wits.ac.za",
   "application": {
     "link": "https://www.wits.ac.za/undergraduate/apply-to-wits/",
-    "open": "2025-04-01",
-    "close": "2025-09-30",
-    "fee": 100,
-    "lateAllowed": true,
-    "lateOpen": "2025-10-01",
-    "lateClose": "2025-10-31"
+    "close": "2026-09-30",
+    "southAfricanFee": 100,
+    "source": "https://www.wits.ac.za/undergraduate/apply-to-wits/",
+    "datesNote": "Health Sciences and certain other programmes closed on 30 June 2026. Wits says applications for 2028 open on 1 March 2027."
   },
   "faculties": [
     "Commerce, Law and Management",
@@ -795,11 +758,11 @@
   "motto": "Creating Future Leaders",
   "website": "https://www.univen.ac.za",
   "application": {
-    "link": "https://www.univen.ac.za/apply/",
-    "open": "2025-04-01",
-    "close": "2025-09-26",
-    "fee": 0,
-    "lateAllowed": false
+    "link": "https://univen.ac.za/student-affairs/student-support-services/how-to-apply/",
+    "open": "2026-05-01",
+    "close": "2026-09-30",
+    "southAfricanFee": 0,
+    "source": "https://univen.ac.za/wp-content/uploads/2026/09/UniVen-2027-Prospectus.pdf"
   },
   "faculties": [
     "Faculty of Science, Engineering and Agriculture",
@@ -843,13 +806,13 @@
   "motto": "We empower people",
   "website": "https://www.tut.ac.za",
   "application": {
-    "link": "https://www.tut.ac.za/online-application-form",
-    "open": "2025-04-01",
-    "close": "2025-09-30",
-    "fee": 240,
-    "lateAllowed": true,
-    "lateOpen": "2025-10-01",
-    "lateClose": "2025-10-31"
+    "link": "https://applications-prod.tut.ac.za/",
+    "open": "2026-04-01",
+    "close": "2026-09-30",
+    "southAfricanFee": 240,
+    "source": "https://tut.ac.za/programme-closing-dates",
+    "feeSource": "https://tut.ac.za/media/tshwane-interim/site-content/documents/First-Year-Course_Information.pdf",
+    "datesNote": "Some programmes closed earlier. Check TUT's site for any vacancies or later intakes."
   },
   "faculties": [
     "Faculty of Engineering and the Built Environment",
@@ -906,13 +869,13 @@
   "motto": "Service Through Knowledge",
   "website": "https://www.uj.ac.za",
   "application": {
-    "link": "https://www.uj.ac.za/admission-aid/undergraduate/",
-    "open": "2025-04-01",
-    "close": "2025-10-31",
-    "fee": 200,
-    "lateAllowed": true,
-    "lateOpen": "2025-01-14",
-    "lateClose": "2025-01-19"
+    "link": "https://uj.ac.za/admission-aid/new/",
+    "open": "2026-04-01",
+    "close": "2026-10-31",
+    "southAfricanFee": 0,
+    "source": "https://uj.ac.za/admission-aid/new/",
+    "feeNote": "The R200 fee is for paper applications, not online applications.",
+    "datesNote": "The regular deadline was 12:00 noon, South African time. UJ does not accept late applications through its standard undergraduate process."
   },
   "faculties": [
     "College of Business and Economics",
@@ -954,6 +917,6 @@
     "instagram": "https://www.instagram.com/universityofjohannesburg",
     "twitter": "https://twitter.com/UJNews"
   },
-  "notes": "Application fee is non-refundable. Meeting the minimum APS does not guarantee admission; specific programs may have higher requirements."
+  "notes": "Meeting the minimum APS does not guarantee admission; specific programmes may have higher requirements."
 }
 ]
