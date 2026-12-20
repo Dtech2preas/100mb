@@ -1,0 +1,528 @@
+{
+  "grade": "12",
+  "generated_at": "2026-12-20T06:38:57Z",
+  "questions_per_topic": 60,
+  "full_platform_url": "https://quiz.dtech-services.co.za",
+  "subjects": {
+    "accounting": {
+      "label": "Accounting",
+      "topic_count": 8,
+      "topics": [
+        {
+          "id": "analysis",
+          "label": "Analysis",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/accounting/analysis.json"
+        },
+        {
+          "id": "budgeting",
+          "label": "Budgeting",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/accounting/budgeting.json"
+        },
+        {
+          "id": "cash_flow",
+          "label": "Cash Flow",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/accounting/cash_flow.json"
+        },
+        {
+          "id": "companies",
+          "label": "Companies",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/accounting/companies.json"
+        },
+        {
+          "id": "financial_statements",
+          "label": "Financial Statements",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/accounting/financial_statements.json"
+        },
+        {
+          "id": "inventory",
+          "label": "Inventory",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/accounting/inventory.json"
+        },
+        {
+          "id": "manufacturing",
+          "label": "Manufacturing",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/accounting/manufacturing.json"
+        },
+        {
+          "id": "reconciliations",
+          "label": "Reconciliations",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/accounting/reconciliations.json"
+        }
+      ]
+    },
+    "life_sciences": {
+      "label": "Life Sciences",
+      "topic_count": 11,
+      "topics": [
+        {
+          "id": "dna_code",
+          "label": "DNA Code",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/dna_code.json"
+        },
+        {
+          "id": "endocrine_system",
+          "label": "Endocrine System",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/endocrine_system.json"
+        },
+        {
+          "id": "environment_humans",
+          "label": "Environment Humans",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/environment_humans.json"
+        },
+        {
+          "id": "environment_plants",
+          "label": "Environment Plants",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/environment_plants.json"
+        },
+        {
+          "id": "evolution",
+          "label": "Evolution",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/evolution.json"
+        },
+        {
+          "id": "genetics",
+          "label": "Genetics",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/genetics.json"
+        },
+        {
+          "id": "human_impact",
+          "label": "Human Impact",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/human_impact.json"
+        },
+        {
+          "id": "human_reproduction",
+          "label": "Human Reproduction",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/human_reproduction.json"
+        },
+        {
+          "id": "meiosis_p1",
+          "label": "Meiosis (Paper 1)",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/meiosis_p1.json"
+        },
+        {
+          "id": "meiosis_p2",
+          "label": "Meiosis (Paper 2)",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/meiosis_p2.json"
+        },
+        {
+          "id": "reproduction_vertebrates",
+          "label": "Reproduction Vertebrates",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/life_sciences/reproduction_vertebrates.json"
+        }
+      ]
+    },
+    "mathematical_literacy": {
+      "label": "Mathematical Literacy",
+      "topic_count": 6,
+      "topics": [
+        {
+          "id": "data_handling",
+          "label": "Data Handling",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/mathematical_literacy/data_handling.json"
+        },
+        {
+          "id": "finance",
+          "label": "Finance",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/mathematical_literacy/finance.json"
+        },
+        {
+          "id": "maps_plans",
+          "label": "Maps Plans",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/mathematical_literacy/maps_plans.json"
+        },
+        {
+          "id": "measurement",
+          "label": "Measurement",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/mathematical_literacy/measurement.json"
+        },
+        {
+          "id": "p1_probability",
+          "label": "(Paper 1) Probability",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/mathematical_literacy/p1_probability.json"
+        },
+        {
+          "id": "p2_probability",
+          "label": "(Paper 2) Probability",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/mathematical_literacy/p2_probability.json"
+        }
+      ]
+    },
+    "mathematics": {
+      "label": "Mathematics",
+      "topic_count": 10,
+      "topics": [
+        {
+          "id": "algebra",
+          "label": "Algebra",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/mathematics/algebra.json"
+        },
+        {
+          "id": "analytical",
+          "label": "Analytical",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/mathematics/analytical.json"
+        },
+        {
+          "id": "calculus",
+          "label": "Calculus",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/mathematics/calculus.json"
+        },
+        {
+          "id": "finance",
+          "label": "Finance",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/mathematics/finance.json"
+        },
+        {
+          "id": "functions",
+          "label": "Functions",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/mathematics/functions.json"
+        },
+        {
+          "id": "geometry",
+          "label": "Geometry",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/mathematics/geometry.json"
+        },
+        {
+          "id": "probability",
+          "label": "Probability",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/mathematics/probability.json"
+        },
+        {
+          "id": "sequences",
+          "label": "Sequences",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/mathematics/sequences.json"
+        },
+        {
+          "id": "statistics",
+          "label": "Statistics",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/mathematics/statistics.json"
+        },
+        {
+          "id": "trigonometry",
+          "label": "Trigonometry",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/mathematics/trigonometry.json"
+        }
+      ]
+    },
+    "physical_sciences": {
+      "label": "Physical Sciences",
+      "topic_count": 15,
+      "topics": [
+        {
+          "id": "acids_bases",
+          "label": "Acids Bases",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/acids_bases.json"
+        },
+        {
+          "id": "chemical_equilibrium",
+          "label": "Chemical Equilibrium",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/chemical_equilibrium.json"
+        },
+        {
+          "id": "chemical_industry",
+          "label": "Chemical Industry",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/chemical_industry.json"
+        },
+        {
+          "id": "doppler_effect",
+          "label": "Doppler Effect",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/doppler_effect.json"
+        },
+        {
+          "id": "electric_circuits",
+          "label": "Electric Circuits",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/electric_circuits.json"
+        },
+        {
+          "id": "electrochemical_reactions",
+          "label": "Electrochemical Reactions",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/electrochemical_reactions.json"
+        },
+        {
+          "id": "electrodynamics",
+          "label": "Electrodynamics",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/electrodynamics.json"
+        },
+        {
+          "id": "electrostatics",
+          "label": "Electrostatics",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/electrostatics.json"
+        },
+        {
+          "id": "momentum_impulse",
+          "label": "Momentum Impulse",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/momentum_impulse.json"
+        },
+        {
+          "id": "newtons_laws",
+          "label": "Newtons Laws",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/newtons_laws.json"
+        },
+        {
+          "id": "optical_phenomena",
+          "label": "Optical Phenomena",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/optical_phenomena.json"
+        },
+        {
+          "id": "organic_chemistry",
+          "label": "Organic Chemistry",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/organic_chemistry.json"
+        },
+        {
+          "id": "reaction_rates",
+          "label": "Reaction Rates",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/reaction_rates.json"
+        },
+        {
+          "id": "vertical_projectile",
+          "label": "Vertical Projectile",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/vertical_projectile.json"
+        },
+        {
+          "id": "work_energy_power",
+          "label": "Work Energy Power",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/physical_sciences/work_energy_power.json"
+        }
+      ]
+    },
+    "technical_mathematics": {
+      "label": "Technical Mathematics",
+      "topic_count": 8,
+      "topics": [
+        {
+          "id": "algebra",
+          "label": "Algebra",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_mathematics/algebra.json"
+        },
+        {
+          "id": "analytical",
+          "label": "Analytical",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/technical_mathematics/analytical.json"
+        },
+        {
+          "id": "calculus",
+          "label": "Calculus",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_mathematics/calculus.json"
+        },
+        {
+          "id": "circle_angular",
+          "label": "Circle Angular",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/technical_mathematics/circle_angular.json"
+        },
+        {
+          "id": "finance",
+          "label": "Finance",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_mathematics/finance.json"
+        },
+        {
+          "id": "functions",
+          "label": "Functions",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_mathematics/functions.json"
+        },
+        {
+          "id": "mensuration",
+          "label": "Mensuration",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/technical_mathematics/mensuration.json"
+        },
+        {
+          "id": "trig",
+          "label": "Trig",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/technical_mathematics/trig.json"
+        }
+      ]
+    },
+    "technical_sciences": {
+      "label": "Technical Sciences",
+      "topic_count": 10,
+      "topics": [
+        {
+          "id": "elasticity",
+          "label": "Elasticity",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_sciences/elasticity.json"
+        },
+        {
+          "id": "electricity",
+          "label": "Electricity",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_sciences/electricity.json"
+        },
+        {
+          "id": "electrochem",
+          "label": "Electrochem",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/technical_sciences/electrochem.json"
+        },
+        {
+          "id": "electromagnetism",
+          "label": "Electromagnetism",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_sciences/electromagnetism.json"
+        },
+        {
+          "id": "materials",
+          "label": "Materials",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/technical_sciences/materials.json"
+        },
+        {
+          "id": "momentum",
+          "label": "Momentum",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_sciences/momentum.json"
+        },
+        {
+          "id": "newtons_laws",
+          "label": "Newtons Laws",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_sciences/newtons_laws.json"
+        },
+        {
+          "id": "organic",
+          "label": "Organic",
+          "paper": 2,
+          "count": 60,
+          "path": "quizzes/grade12/technical_sciences/organic.json"
+        },
+        {
+          "id": "waves",
+          "label": "Waves",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_sciences/waves.json"
+        },
+        {
+          "id": "work_energy",
+          "label": "Work Energy",
+          "paper": 1,
+          "count": 60,
+          "path": "quizzes/grade12/technical_sciences/work_energy.json"
+        }
+      ]
+    }
+  },
+  "total_topics": 68,
+  "total_questions": 4080
+}
