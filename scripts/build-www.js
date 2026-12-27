@@ -38,8 +38,7 @@ const ALLOWED_EXTS = new Set([
   '.webp',
   '.woff',
   '.woff2',
-  '.ttf',
-  '.txt'
+  '.ttf'
 ]);
 
 function copyDir(src, dest) {

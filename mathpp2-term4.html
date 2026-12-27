@@ -202,10 +202,24 @@
     };
 
     async function loadQuestions() {
-      const response = await fetch('quizzes/mathpp2term4.json');
-      const allQuestions = await response.json();
-      questions = shuffleArray(allQuestions).slice(0, questionLimit);
-      showQuestion();
+      const questionEl = document.getElementById('question-text');
+      const optionsContainer = document.getElementById('options-container');
+      try {
+        const response = await fetch('quizzes/mathpp2term4.json');
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const allQuestions = await response.json();
+        if (!Array.isArray(allQuestions) || allQuestions.length === 0) {
+          questionEl.innerText = 'No questions are available for Mathematics Paper 2 Term 4 yet.';
+          optionsContainer.innerHTML = '<p style="margin-top:0.75rem;"><a href="quizes.html?subject=mathematics" style="color:#00d8ff;">Browse available Mathematics quizzes</a></p>';
+          document.getElementById('mode-btn').style.display = 'none';
+          return;
+        }
+        questions = shuffleArray(allQuestions).slice(0, questionLimit);
+        showQuestion();
+      } catch (err) {
+        questionEl.innerText = 'Unable to load quiz questions right now. Please try again later.';
+        optionsContainer.innerHTML = '<p style="margin-top:0.75rem;"><a href="quizes.html?subject=mathematics" style="color:#00d8ff;">Browse available Mathematics quizzes</a></p>';
+      }
     }
 
     function shuffleArray(array) {
@@ -347,7 +361,7 @@
   doc.text("In recognition of outstanding performance in:", pageWidth / 2, 120, { align: 'center' });
 
   doc.setFont('times', 'bold');
-  doc.text("MATHEMATICS – PAPER 2QUIZ (TERM 4)", pageWidth / 2, 132, { align: 'center' });
+  doc.text("MATHEMATICS – PAPER 2 QUIZ (TERM 4)", pageWidth / 2, 132, { align: 'center' });
 
   // Score
   doc.setFontSize(18);
